@@ -97,3 +97,21 @@ core_freq=250
 raspivid --verbose --nopreview -hf -vf --width 640 --height 480 --framerate 15 --bitrate 1000000 --profile baseline --timeout 0 -o - | gst-launch-1.0 -v fdsrc ! h264parse ! rtph264pay config-interval=1 pt=96 ! udpsink host=127.0.0.1 port=8004
 ```
 
+
+## rbenv
+
+```
+sudo apt-get update
+sudo apt-get install git-core
+echo 'eval "$(rbenv init -)"' >> ~/.bashrc
+type rbenv
+git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
+git clone https://github.com/sstephenson/rbenv-gem-rehash.git ~/.rbenv/plugins/rbenv-gem-rehash
+sudo apt-get install build-essential libssl-dev libcurl4-openssl-dev libreadline-dev -y
+rbenv install --list
+rbenv install 2.3.1 -k
+rbenv global 2.3.1
+ruby -v
+
+
+```
