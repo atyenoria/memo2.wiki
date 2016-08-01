@@ -98,7 +98,7 @@ raspivid --verbose --nopreview -hf -vf --width 640 --height 480 --framerate 15 -
 ```
 
 
-## rbenv
+## ruby
 
 ```
 sudo apt-get update
