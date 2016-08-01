@@ -6,7 +6,7 @@ sudo /etc/init.d/networking restart
 sudo reboot
 ```
 
-## camera
+## raspi camera
 ```
 sudo raspi-config
 raspistill -o test.jpg
