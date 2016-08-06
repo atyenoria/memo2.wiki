@@ -115,3 +115,11 @@ ruby -v
 
 
 ```
+
+
+## gpio pi user permission error
+
+```
+sudo chown root.gpio /dev/gpiomem
+sudo chmod g+rw /dev/gpiomem
+```
