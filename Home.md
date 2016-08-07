@@ -123,3 +123,12 @@ ruby -v
 sudo chown root.gpio /dev/gpiomem
 sudo chmod g+rw /dev/gpiomem
 ```
+
+
+## node
+
+```
+curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.4/install.sh | bash
+source ~/.bashrc
+nvm install  v4.4.7
+```
