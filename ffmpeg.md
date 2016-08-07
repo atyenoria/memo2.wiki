@@ -11,7 +11,7 @@ sudo make install
 
 cd ~/ffmpeg_build 
 git clone https://github.com/FFmpeg/FFmpeg.git
-cd ffmpeg
+cd FFmpeg
 sudo ./configure --arch=armel --target-os=linux --enable-gpl --enable-libx264 --enable-nonfree
 make
 sudo make install
